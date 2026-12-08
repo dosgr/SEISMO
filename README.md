@@ -47,3 +47,28 @@ Copyleft 2026 — AGPL v3 / CC BY-SA 4.0.
 ## Browser interface
 
 ![Screenshot of the live English SEISMO browser interface](docs/browser-en.jpg)
+
+
+## Citation / Βιβλιογραφική αναφορά
+
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961677.svg)](https://doi.org/10.5281/zenodo.24961677)
+
+Use the DOI for the archived release you used. Για την παραπομπή σου χρησιμοποίησε το DOI της έκδοσης που χρησιμοποίησες. [Concept DOI](https://doi.org/10.5281/zenodo.24961677) · [CITATION.cff](CITATION.cff).
+
+### Archival & Preservation / Αρχειοθέτηση
+
+- [v1.0.0](https://github.com/dosgr/SEISMO/releases/tag/v1.0.0) · [10.5281/zenodo.24961679](https://doi.org/10.5281/zenodo.24961679)
+- [v1.1.0](https://github.com/dosgr/SEISMO/releases/tag/v1.1.0) · [10.5281/zenodo.24961710](https://doi.org/10.5281/zenodo.24961710)
+
+Kekempanos, L. (2026). *SEISMO – Σεισμορουλέτα* (v1.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24961710
+
+```bibtex
+@software{kekempanos2026seismo,
+  author = {Kekempanos, Lykourgos},
+  title = {SEISMO – Σεισμορουλέτα},
+  year = {2026},
+  version = {v1.1.0},
+  doi = {10.5281/zenodo.24961710},
+  publisher = {Zenodo}
+}
+```

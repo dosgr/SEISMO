@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the DOI of the archived version you
+  used.
+type: software
+title: SEISMO – Σεισμορουλέτα
+authors:
+- family-names: Kekempanos
+  given-names: Lykourgos
+doi: 10.5281/zenodo.24961677
+repository-code: https://github.com/dosgr/SEISMO
+url: https://dos.gr/seismo/
