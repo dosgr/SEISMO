@@ -57,18 +57,23 @@ Use the DOI for the archived release you used. Για την παραπομπή 
 
 ### Archival & Preservation / Αρχειοθέτηση
 
-- [v1.0.0](https://github.com/dosgr/SEISMO/releases/tag/v1.0.0) · [10.5281/zenodo.24961679](https://doi.org/10.5281/zenodo.24961679)
-- [v1.1.0](https://github.com/dosgr/SEISMO/releases/tag/v1.1.0) · [10.5281/zenodo.24961710](https://doi.org/10.5281/zenodo.24961710)
+Versions ending in `-archive.1` are documented archival source variants with original neutral support icons. Each ZIP contains the original release, commit, and per-file checksums in `ARCHIVAL-VARIANT.md`.
 
-Kekempanos, L. (2026). *SEISMO – Σεισμορουλέτα* (v1.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24961710
+Οι εκδόσεις με κατάληξη `-archive.1` είναι τεκμηριωμένα αρχειακά αντίγραφα με ουδέτερα γραφικά υποστήριξης. Το αρχικό release, το commit και τα αποτυπώματα ανά αρχείο περιγράφονται στο `ARCHIVAL-VARIANT.md`.
+
+- [v1.0.0](https://github.com/dosgr/SEISMO/releases/tag/v1.0.0) · [v1.0.0 — 10.5281/zenodo.24961679](https://doi.org/10.5281/zenodo.24961679)
+- [v1.1.0](https://github.com/dosgr/SEISMO/releases/tag/v1.1.0) · [v1.1.0 — 10.5281/zenodo.24961710](https://doi.org/10.5281/zenodo.24961710)
+- [v1.1.1](https://github.com/dosgr/SEISMO/releases/tag/v1.1.1) · [v1.1.1-archive.1 — 10.5281/zenodo.24961975](https://doi.org/10.5281/zenodo.24961975)
+
+Kekempanos, L. (2026). *SEISMO – Σεισμορουλέτα* (v1.1.1-archive.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24961975
 
 ```bibtex
 @software{kekempanos2026seismo,
   author = {Kekempanos, Lykourgos},
   title = {SEISMO – Σεισμορουλέτα},
   year = {2026},
-  version = {v1.1.0},
-  doi = {10.5281/zenodo.24961710},
+  version = {v1.1.1-archive.1},
+  doi = {10.5281/zenodo.24961975},
   publisher = {Zenodo}
 }
 ```
